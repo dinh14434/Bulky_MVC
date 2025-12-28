@@ -1,0 +1,41 @@
+{
+  "name": "Do The Vinh",
+  "location": "Hanoi, Vietnam",
+  "headline": "Backend Developer (.NET) – Logistics & Warehouse Systems",
+  "summary": "Backend engineer with 3 years building ERP and logistics platforms (H2ALL/FastLink). Experienced in multi-tier .NET (WinForms + services), SQL Server/MySQL, DevExpress reporting, and integrations across Warehouse V3, Checkpoint/Handover, Finance, E-commerce, and GPS.",
+  "impact": [
+    {
+      "label": "Report runtime",
+      "value": "~40% faster",
+      "detail": "Batching + indexing + optimized execution plans"
+    },
+    {
+      "label": "DB query cost",
+      "value": "~30% lower",
+      "detail": "Reduced query cost via tuning & caching"
+    },
+    {
+      "label": "Warehouse workflows",
+      "value": "Standardized",
+      "detail": "Inbound/Outbound/Inventory across branches"
+    }
+  ],
+  "skills": {
+    "Languages/Frameworks": ["C#", ".NET", "ASP.NET Core", "WinForms", "LINQ"],
+    "Data": ["SQL Server", "MySQL", "Indexing", "Batching", "Execution plan tuning"],
+    "Architecture": ["Multi-tier (BL/DL/DTO)", "REST/WCF", "DTO contracts", "TransactionScope concept"],
+    "Domain": [
+      "Warehouse V3 (Inbound/Outbound/Inventory/Location-Cell)",
+      "Checkpoint (Handover/POD)",
+      "Finance/Revenue",
+      "E-commerce",
+      "GPS"
+    ],
+    "Tools/Delivery": ["Git/GitHub", "GitHub Actions CI", "Azure App Service"]
+  },
+  "social": {
+    "email": "dothevinh.dev@example.com",
+    "linkedin": "https://www.linkedin.com/in/placeholder",
+    "github": "https://github.com/placeholder"
+  }
+}

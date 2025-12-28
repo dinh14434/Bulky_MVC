@@ -1,0 +1,18 @@
+[
+  {
+    "week": "Week 1",
+    "focus": ".NET 7 WebAPI + EF Core + PostgreSQL + Docker Compose + Swagger/Health checks"
+  },
+  {
+    "week": "Week 2",
+    "focus": "xUnit + Moq tests (40+), add MongoDB read model, cleaner architecture layers"
+  },
+  {
+    "week": "Week 3",
+    "focus": "RabbitMQ/MassTransit messaging + approval workflow + idempotency/correlationId"
+  },
+  {
+    "week": "Week 4",
+    "focus": "Gateway (YARP), GitHub Actions CI, deploy to Azure (optional)"
+  }
+]

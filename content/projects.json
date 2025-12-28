@@ -1,0 +1,49 @@
+[
+  {
+    "slug": "bulkybook-v2",
+    "name": "BulkyBook (v2)",
+    "status": "Shipped",
+    "summary": "ASP.NET Core MVC platform with Identity, social login, Stripe payments, admin CRUD, and MySQL.",
+    "tags": ["ASP.NET Core", "MVC", "MySQL", "Identity", "Payments"],
+    "links": {
+      "live": "https://example.com/bulkybook-v2",
+      "github": "https://github.com/placeholder/bulkybook-v2"
+    }
+  },
+  {
+    "slug": "bulkybook-v1",
+    "name": "BulkyBook (v1)",
+    "status": "Shipped",
+    "summary": "Foundational MVC build focused on CRUD, role management, and a clean admin experience.",
+    "tags": ["ASP.NET Core", "MVC", "CRUD"],
+    "links": {
+      "live": "https://example.com/bulkybook-v1",
+      "github": "https://github.com/placeholder/bulkybook-v1"
+    }
+  },
+  {
+    "slug": "shopee-ui-clone",
+    "name": "Shopee UI Clone",
+    "status": "Learning",
+    "summary": "Front-end learning project replicating Shopee layouts with HTML/CSS.",
+    "tags": ["HTML", "CSS", "Responsive"],
+    "links": {
+      "github": "https://github.com/placeholder/shopee-ui-clone"
+    }
+  },
+  {
+    "slug": "mini-h2all",
+    "name": "Mini H2ALL (Capstone)",
+    "status": "In Progress",
+    "summary": "Logistics mini-platform using .NET 7 WebAPI, EF Core, PostgreSQL, Docker Compose, RabbitMQ, and MassTransit.",
+    "tags": [".NET 7", "WebAPI", "PostgreSQL", "Docker", "RabbitMQ"],
+    "roadmap": [
+      "Finish core CRUD + auth",
+      "Add event-driven workflow with MassTransit",
+      "Deploy staging environment"
+    ],
+    "links": {
+      "github": "https://github.com/placeholder/mini-h2all"
+    }
+  }
+]
